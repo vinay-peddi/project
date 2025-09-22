@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Offset for fixed navbar */
+[id] {
+  scroll-margin-top: 5rem; /* Adjust to your navbar height */
+}
+
